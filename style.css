@@ -1,0 +1,205 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+:root {
+  --rang: rgba(188, 170, 170, 1);
+}
+
+.navbar {
+    padding: 10px;
+  background-color: white;
+  box-shadow: 0px 4px 8.7px 0px rgba(0, 0, 0, 0.25);
+
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: space-between;
+}
+
+ul {
+  display: flex;
+  list-style: none;
+  gap: 60px;
+}
+
+a {
+  text-decoration: none;
+  color: var(--rang);
+}
+
+.wrapper,
+ul,
+.btndiv {
+  display: flex;
+  align-items: center;
+}
+
+a img {
+  width: 25px;
+}
+
+a{
+  display: flex;
+  align-items: center;
+  transition: 0.2s ease-in-out all;
+  padding-bottom: 10px;
+}
+
+button {
+  color: rgba(239, 64, 15, 1);
+  border: 2px solid rgba(239, 64, 15, 1);
+  background-color: white;
+  border-radius: 15px;
+  padding: 8px 30px;
+  font-size: 24px;
+}
+.btndiv{
+    gap: 40px;
+}
+a:hover{
+       color: rgba(239, 64, 15, 1);
+    border-bottom: 2px solid rgba(239, 64, 15, 1);
+}
+
+.navbarr{
+    padding: 60px;
+    
+}
+.containerr{
+    max-width: 1200px;
+    margin: auto;
+
+}
+
+.wrapperr{
+    display: flex;justify-content: space-between;
+}
+
+.nom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+input{
+    width: 386px;
+height: 63px;
+border-radius: 20px;
+background-color: black;
+color: white;
+
+}
+
+.btndivv{
+    width: 116px;
+height: 63px
+border-radius: 20px;
+
+}
+.mon{
+    margin-right: 360px;
+    
+}
+
+
+
+.spes{
+    
+}
+.mon{
+      display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+
+
+.umar{
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+
+
+.container-hero{
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+
+
+.wrapper-berend{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+.nommm{
+  align-items: center;
+  justify-items: center;
+  
+}
+.alt{
+  align-items: center;
+  justify-items: center;
+}
+
+.yellov{
+  align-items: center;
+  justify-items: center;
+}
+.wite{
+  align-items: center;
+  justify-items: center;
+}
+
+
+.umar1{
+  align-items: center;
+  justify-items: center;
+}
+.umar2{
+  align-items: center;
+  justify-items: center;
+}
+
+.umar3{
+  align-items: center;
+  justify-items: center;
+}
+
+.umar4{
+  align-items: center;
+  justify-items: center;
+}
+
+.red{
+  align-items: center;
+  justify-items: center;
+}
+
+.blac{
+  align-items: center;
+  justify-items: center;
+}
+.gery{
+  align-items: center;
+  justify-items: center;
+}
+
+
+
+
